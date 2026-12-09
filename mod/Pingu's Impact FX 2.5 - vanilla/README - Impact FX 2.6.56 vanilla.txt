@@ -1,5 +1,5 @@
 Pingu's Impact FX 2.6.56 - vanilla
-For stock IL-2 Great Battles, game build 20261124 (25 Nov 2026). Jungle Hawks has Impact FX built in: do not use this pack with Jungle Hawks.
+For stock IL-2 Great Battles, game build 20261204 (9 Dec 2026). Jungle Hawks has Impact FX built in: do not use this pack with Jungle Hawks.
 
 Install
 - JH-Installer puts this folder in MODS. Enable it in JSGME.
@@ -25,5 +25,5 @@ Changes since 2.5.1
 - Fire chance: fire_chance_pct=50 (0.5 x the 2.5.1 chance). Film particle speed: laminar_speed_pct=100.
 
 Test status
-- Offline plugin host on game build 20261124: the plugin installs (init 0). Surface profiles matched 105 aircraft, 0 unknown loose models.
+- Offline plugin host on game build 20261204: the plugin installs (init 0). Surface profiles matched 105 aircraft, 0 unknown loose models.
 - Not flown.
