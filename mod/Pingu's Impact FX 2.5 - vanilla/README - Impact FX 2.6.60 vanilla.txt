@@ -1,4 +1,4 @@
-Pingu's Impact FX 2.6.59 - vanilla
+Pingu's Impact FX 2.6.60 - vanilla
 For stock IL-2 Great Battles, game build 20261204 (9 Dec 2026). Jungle Hawks has Impact FX built in: do not use this pack with Jungle Hawks.
 
 Install
@@ -6,11 +6,17 @@ Install
 - With 'Pingus Better BoX AI 2 - vanilla' too: enable both packs, then enable 'Pingu's vanilla AI + FX - loader list' last. Its gbml.ini lists both plugins.
 
 Contents
-- bin/game/gbml/impactfx.dll: Impact FX 2.6.59 (the DLL reports 2.6.57 in its log).
+- bin/game/gbml/impactfx.dll: Impact FX 2.6.60 (the DLL reports 2.6.57 in its log).
 - bin/game/gbml/impactfx.ini: settings. Test switches laminar_test and scorch_test are 0.
 - bin/game/winmm.dll, GBML.dll, gbml.ini: GB Mod Loader 1.6.0 by Dusty.
 - data/graphics/effects (pifx, air, arm, surf) and data/graphics/textures (particles, decals): the effect files.
 - data/luascripts/hookargs.txt: the stock hook list plus the Impact FX effect entries 58340-58353.
+
+Changes in 2.6.60
+- Gun smoke from gunners and fixed guns is back to the stock amount. Muzzle flash and light are not changed.
+- Added the fire glow texture and material that six fire effects name and the pack did not contain.
+- Removed 28 hook list entries for effect files that do not exist.
+- Hit surface data for the B-17 updated for the current 8th Airforce B-17.
 
 Changes in 2.6.59
 - Radial, cowl and inline engine fire, exhaust heat haze and the engine failure smoke trail aft along the aircraft.
@@ -33,5 +39,5 @@ Changes since 2.5.1
 - Fire chance: fire_chance_pct=50 (0.5 x the 2.5.1 chance). Film particle speed: laminar_speed_pct=100.
 
 Test status
-- Offline plugin host on game build 20261204: the plugin installs (init 0).
+- Offline plugin host on game build 20261204: 2.6.59 installs (init 0). 2.6.60 changes only data in the DLL, no code; not run again.
 - Not flown.
